@@ -14,3 +14,5 @@ You can also import from inside a subroutine - the import will go out of scope w
 As of v1.3, Subterra also supports importing from Python files with the extension `.stpy`. These files _cannot_ be the main entry point of a program, but allow for creating more powerful imported modules than Subterra alone can handle. You can see `lib/math.stpy` for an example of how one of these files is put together.
 
 Subterra also features a standard library in the `lib` folder of it's installation - on import, it will attempt to import relative to the executing program first, then check the standard library.
+
+**Next Section: [[Language Reference]]**
