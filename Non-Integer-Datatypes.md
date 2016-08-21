@@ -2,11 +2,14 @@ One of the main limitations of Subterra is that it only handles integers; howeve
 
 Example:
 ```
-"Hello world!" ~> Resulting stack: [72,101,108,108,111,32,119,111,114,108,100,33,12]
-                                                                                ~ ^ the length of the string
+"Hello world!" 
+~ Resulting stack: [72,101,108,108,111,32,119,111,114,108,100,33,12]
+                                                                ~ ^ the length of the string
 
 ~ A simple print function
 0 { w [0>] {bct1-} $ }
 
 "Hello world!"0# ~> prints "Hello world!"
 ```
+
+**Next Section: [[Understanding Subroutines]]**
