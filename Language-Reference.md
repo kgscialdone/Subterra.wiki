@@ -32,4 +32,4 @@ All of Subterra's instructions are documented here.
 | `d` | Pushes the program's current recursion depth. Useful for preventing code from running when a module is imported (can be used analagously to Python's `if __name__ == '__main__'` by checking it against `0`). |
 | `m` | Pops a string from the stack and imports the file at that path. See Import System for details. |
 | `.` | Calls an imported subroutine using the next two integers (respectively import ID and subroutine ID). See Import System for details. |
-| Space, Tab, Newline, `|;` | Token seperators (i.e. `15` will push `[15]`, where `1;5` will push `[1,5]`. Will be otherwise ignored. |
+| Space, Tab, Newline, `|;` | Token seperators (i.e. `15` will push `[15]`, where `1;5` will push `[1,5]`). Will be otherwise ignored. |
