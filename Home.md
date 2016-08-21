@@ -1,3 +1,5 @@
+Welcome to the Subterra wiki! Feel free to search around in the documentation, or start at the beginning with this page.
+
 ## What is Subterra?
 Subterra is an esoteric programming language designed to be simple yet powerful. Every instruction in Subterra consists of only one character, it uses a single stack for data storage, and the only datatype it handles is integers (a typical "tarpit language").
 
